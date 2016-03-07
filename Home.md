@@ -1,1 +1,12 @@
-Welcome to the Note-Document- wiki!
+* Linux笔记
+* [Mysql笔记](https://github.com/chuming03403/Note-Document-/wiki/Mysql)
+* memcache笔记
+* MongoDb笔记
+* Redis笔记
+* PHP笔记
+* Golang语言笔记
+* Python语言笔记
+* SPSS笔记
+* Hadoop笔记
+* Spark笔记
+* 人工智能、机器学习笔记
